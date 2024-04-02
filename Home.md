@@ -13,9 +13,9 @@ The users must be registered and log in to book a doctor. The search results wil
 9. Security: Secure data transmission and role-based access control.
 # Quality Attributes
 1.  Make sure the system works smoothly without crashing.
-2.  Ensure the system can handle more users and appointments as it grows.
-3.  Keep the system running fast and responsive for quick appointment bookings.
-4.  Make it easy for users to navigate and book appointments without confusion.
-5.  Keep user information safe from hackers or unauthorized access.
-6.  Ensure the system is always available for users to book appointments.
+2.  make sure that the system can handle much users and appointments as it is possible.
+3.  Keep the system running fast and helpful for the quick appointments booking.
+4.  make it easy to use for the users.
+5.  Keep user information safe from hackers or untrusted access.
+6.  make sure the system is always available for users to book appointments.
 7.  Make it easy for developers to fix issues and update the system.
