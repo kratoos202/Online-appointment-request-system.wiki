@@ -19,3 +19,11 @@ The users must be registered and log in to book a doctor. The search results wil
 5.  Keep user information safe from hackers or untrusted access.
 6.  make sure the system is always available for users to book appointments.
 7.  Make it easy for developers to fix issues and update the system.
+# Constraints
+1. Doctors must provide their available and busy timings for booking management.
+2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
+3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
+# Actors/ Roles
+1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and users feedback.
+2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, and checks booking status.
+3. Admin : Manages the booking process by receiving and forwarding requests between users and doctors, Updates booking status and sends confirmation notifications to users.
