@@ -1,6 +1,12 @@
 # introduction
 this is an Online Doctor Appointment smart web application. This provides a login for both doctors and users. Doctors can register by giving his free timings or the times he is busy and stuff like that, the doctor can log in by giving username and password. The doctor can view the booking request becuase he has the priorety to do that unlike the customers , He can also view the feedback given by the users. 
 The users must be registered and log in to book a doctor. The search results will show the list of doctors matching users required filters and he can select one and send a request , the request will be forwarded to admin and admin forward to doctor and if he is available he will send the confirmation request back to admin the admin update the booking request and says confirmed to the users. The users can view the status in the status tab and also he will get the mail saying the booking is Confirmed.
+# Actors/ Roles
+1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and users feedback.
+2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, and checks booking status.
+3. Admin : Manages the booking process by receiving and forwarding requests between users and doctors, Updates booking status and sends confirmation notifications to users.
+# Context 
+This online doctor appointment system includes user authentication for both doctors and patients. Doctors register their availability, and patients search for doctors based on various criteria. Patients send booking requests, which are managed by the admin. Users receive notifications on booking status and can track progress through a status tab. Feedback from users helps maintain quality.
 # Functional Requirements
 1. User Registration and Login: Users register with personal details and login securely.
 2. Doctor Registration and Login: Doctors register with qualifications, specialty, and login credentials.
@@ -23,7 +29,4 @@ The users must be registered and log in to book a doctor. The search results wil
 1. Doctors must provide their available and busy timings for booking management.
 2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
 3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
-# Actors/ Roles
-1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and users feedback.
-2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, and checks booking status.
-3. Admin : Manages the booking process by receiving and forwarding requests between users and doctors, Updates booking status and sends confirmation notifications to users.
+
