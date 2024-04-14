@@ -5,8 +5,6 @@ The users must be registered and log in to book a doctor. The search results wil
 1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and users feedback.
 2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, and checks booking status.
 3. Admin : Manages the booking process by receiving and forwarding requests between users and doctors, Updates booking status and sends confirmation notifications to users.
-# Context 
-This online doctor appointment system includes user authentication for both doctors and patients. Doctors register their availability, and patients search for doctors based on various criteria. Patients send booking requests, which are managed by the admin. Users receive notifications on booking status and can track progress through a status tab. Feedback from users helps maintain quality.
 # Functional Requirements
 1. User Registration and Login: Users register with personal details and login securely.
 2. Doctor Registration and Login: Doctors register with qualifications, specialty, and login credentials.
