@@ -7,6 +7,9 @@ The users must be registered and log in to book a doctor. The search results wil
 3. Admin : Manages the booking process by receiving and forwarding requests between users and doctors, Updates booking status and sends confirmation notifications to users.
 # Context
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
+# Use Case Diagram
+![Capture](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/38fad65c-4247-4bcc-a53e-af777b413a66)
+
 # Functional Requirements
 1. User Registration and Login: Users register with personal details and login securely.
 2. Doctor Registration and Login: Doctors register with qualifications, specialty, and login credentials.
