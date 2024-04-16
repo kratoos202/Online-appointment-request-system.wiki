@@ -33,4 +33,5 @@ The users must be registered and log in to book a doctor. The search results wil
 2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
 3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
 # Assumptions
-1.
+1. it is available 24/7 
+2. it supports all devices systems such as (ios,android or windows)
