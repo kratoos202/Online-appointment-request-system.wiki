@@ -29,4 +29,5 @@ The users must be registered and log in to book a doctor. The search results wil
 1. Doctors must provide their available and busy timings for booking management.
 2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
 3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
-
+# Assumptions
+1.
