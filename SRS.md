@@ -35,6 +35,19 @@ The users must be registered and log in to book a doctor. The search results wil
 # Assumptions
 1. it is available 24/7 
 2. it supports all devices systems such as (ios,android or windows)
+# External Libraries
+1. Frontend Frameworks:
+- React.js: A JavaScript library for building user interfaces, maintained by Facebook. It's known for its component-based architecture and efficient rendering.
+- Angular: A platform and framework for building single-page client applications using HTML and TypeScript. Developed and maintained by Google.
+- Vue.js: A progressive JavaScript framework for building UIs, often praised for its simplicity and ease of integration.
+2. Backend Frameworks:
+- Express.js: A minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications.
+- Django: A high-level Python web framework that encourages rapid development and clean, pragmatic design. It's known for its built-in admin interface and ORM.
+- Spring Boot: An opinionated framework for building production-ready Spring applications quickly. It simplifies the development of Java-based web applications.
+3. Real time communication:
+- Socket.IO: A popular library that enables real-time bidirectional event-based communication between clients and servers using WebSockets, Provides features like room support, broadcasting to multiple sockets, and automatic reconnection.
+- Web Real Time Communication : A free, open-source project that enables peer-to-peer communication between browsers, Allows for real-time audio, video, and data transfer without the need for plugins.
+4. 
 # Services
 1. Appointment Service: Manages the booking and scheduling of appointments between users and doctors, Allows users to search for available doctors based on various criteria (specialty, location, availability), Handles the process of sending appointment requests to doctors and confirming appointments.
 2. Doctor Service: Handles doctor registration and profile management, Allows doctors to set their availability schedule and update their profile information, Provides functionality for doctors to view and manage booking requests and user feedback.
