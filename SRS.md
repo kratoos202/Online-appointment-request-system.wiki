@@ -40,5 +40,5 @@ The users must be registered and log in to book a doctor. The search results wil
 2. Doctor Service: Handles doctor registration and profile management, Allows doctors to set their availability schedule and update their profile information, Provides functionality for doctors to view and manage booking requests and user feedback.
 3. Email Service: Sends automated email notifications to users for registration confirmation, appointment booking, and appointment confirmatio, Integrates with SMTP servers or third-party email APIs (like SendGrid, Amazon SES).
 4. Feedback Service: Manages the collection and storage of feedback provided by users about their appointments with doctors, Allows users to submit feedback and ratings for doctors they have visited, Provides doctors with the ability to view and respond to user feedback.
-5.Notification Service: Sends real time notifications to users and doctors about appointment updates, changes, and reminders.
-6.Search Service: Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
+5. Notification Service: Sends real time notifications to users and doctors about appointment updates, changes, and reminders.
+6. Search Service: Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
