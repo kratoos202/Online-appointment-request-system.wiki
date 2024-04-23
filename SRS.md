@@ -35,3 +35,10 @@ The users must be registered and log in to book a doctor. The search results wil
 # Assumptions
 1. it is available 24/7 
 2. it supports all devices systems such as (ios,android or windows)
+# Services
+1. Appointment Service: Manages the booking and scheduling of appointments between users and doctors, Allows users to search for available doctors based on various criteria (specialty, location, availability), Handles the process of sending appointment requests to doctors and confirming appointments.
+2. Doctor Service: Handles doctor registration and profile management, Allows doctors to set their availability schedule and update their profile information, Provides functionality for doctors to view and manage booking requests and user feedback.
+3. Email Service: Sends automated email notifications to users for registration confirmation, appointment booking, and appointment confirmatio, Integrates with SMTP servers or third-party email APIs (like SendGrid, Amazon SES).
+4. Feedback Service: Manages the collection and storage of feedback provided by users about their appointments with doctors, Allows users to submit feedback and ratings for doctors they have visited, Provides doctors with the ability to view and respond to user feedback.
+5.Notification Service: Sends real time notifications to users and doctors about appointment updates, changes, and reminders.
+6.Search Service: Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
