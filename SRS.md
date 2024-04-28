@@ -2,7 +2,7 @@
 this is an Online Doctor Appointment smart web application. This provides a login for both doctors and users. Doctors can register by giving his free timings or the times he is busy and stuff like that, the doctor can log in by giving username and password. The doctor can view the booking request becuase he has the priorety to do that unlike the customers , He can also view the feedback given by the users. 
 The users must be registered and log in to book a doctor. The search results will show the list of doctors matching users required filters and he can select one and send a request , the request will be forwarded to doctor and if he is available he will send the confirmation request back to the user and the system will update the booking request and says confirmed to the users. The users can view the status in the status tab and also he will get the mail saying the booking is Confirmed.
 # Actors/ Roles
-1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and users feedback.
+1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and update booking status and users feedback.
 2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, and checks booking status.
 
 # Context
