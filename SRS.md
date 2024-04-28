@@ -3,7 +3,7 @@ this is an Online Doctor Appointment smart web application. This provides a logi
 The users must be registered and log in to book a doctor. The search results will show the list of doctors matching users required filters and he can select one and send a request , the request will be forwarded to doctor and if he is available he will send the confirmation request back to the user and the system will update the booking request and says confirmed to the users. The users can view the status in the status tab and also he will get the mail saying the booking is Confirmed.
 # Actors/ Roles
 1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and update booking status and users feedback.
-2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, and checks booking status.
+2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, see other users feedback, and checks booking status.
 
 # Context
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
