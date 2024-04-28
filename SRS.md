@@ -8,9 +8,7 @@ The users must be registered and log in to book a doctor. The search results wil
 # Context
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
 # Use Case Diagram
-![Capture](
-![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/27322039-b4c2-464a-bb3f-cd5500b99e0b)
-)
+![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
 
 # Functional Requirements
 1. User Registration and Login: Users register with personal details and login securely.
