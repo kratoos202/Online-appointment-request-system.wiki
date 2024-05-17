@@ -49,3 +49,18 @@ The users must be registered and log in to book a doctor. The search results wil
 4. Feedback Service: Manages the collection and storage of feedback provided by users about their appointments with doctors, Allows users to submit feedback and ratings for doctors they have visited, Provides doctors with the ability to view and respond to user feedback.
 5. Notification Service: Sends real time notifications to users and doctors about appointment updates, changes, and reminders.
 6. Search Service: Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
+# Non Functional Requirements
+Performance Requirements:
+
+The system must not accumulate high numbers of users without any fault.
+Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
+Security Requirements:
+
+System will use secure database.
+Normal users can just read or write information but they can not edit or modify existing information.
+Error Handling:
+
+OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
+Safety Requirements:
+
+System use must not cause any harm to human users.
