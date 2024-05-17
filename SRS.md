@@ -3,6 +3,13 @@ this is an Online Doctor Appointment smart web application. This provides a logi
 The users must be registered and log in to book a doctor. The search results will show the list of doctors matching users required filters and he can select one and send a request , the request will be forwarded to doctor and if he is available he will send the confirmation request back to the user and the system will update the booking request and says confirmed to the users. The users can view the status in the status tab and also he will get the mail saying the booking is Confirmed.
 # Scope
 The Online Appointment System for visiting doctors strives to offer patients a convenient platform to schedule appointments with healthcare professionals. This system will streamline the process of booking appointments, reducing waiting times, and enhancing overall patient experience.
+1. Log In: Users can securely log in to their accounts using the credentials they have registered.
+2. Log out: Users have the option to log out of their accounts in order to safeguard their data.
+3. Appointment: Users can schedule appointments with their preferred doctors.
+4. Doctor Arrival and Departure time: The system will record the arrival and departure times of doctors. Users will be notified at these times.
+5. Ongoing Serial Numbers: Users will receive notifications regarding the current queue status and their estimated turn.
+6. Review of Doctors: Users can submit reviews for doctors by leaving comments about their experiences.
+7. Doctor and Patient Info: Information regarding doctors and patients will be securely stored for future reference.
 # Actors/ Roles
 1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and update booking status and users feedback.
 2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, see other users feedback, and checks booking status.
