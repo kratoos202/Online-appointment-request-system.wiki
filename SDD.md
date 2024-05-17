@@ -15,7 +15,7 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 6. Review of Doctors: Users can submit reviews for doctors by leaving comments about their experiences.
 7. Doctor and Patient Info: Information regarding doctors and patients will be securely stored for future reference.
 
-# 2.Goals
+## 1.3 Goals
 1. Our aim is to ensure that everyone can secure appointments with the appropriate doctor.
 2. Individuals can save time when scheduling doctor appointments.
 3. Users have the option to receive health tips from online doctors, which can help them in emergency.
