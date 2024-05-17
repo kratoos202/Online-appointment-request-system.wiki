@@ -4,12 +4,6 @@ The users must be registered and log in to book a doctor. The search results wil
 # Actors/ Roles
 1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and update booking status and users feedback.
 2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, see other users feedback, and checks booking status.
-
-# Context
-![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
-# Use Case Diagram
-![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
-
 # Functional Requirements
 1. User Registration and Login: Users register with personal details and login securely.
 2. Doctor Registration and Login: Doctors register with qualifications, specialty, and login credentials.
