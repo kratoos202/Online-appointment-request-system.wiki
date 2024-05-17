@@ -35,6 +35,7 @@ The users must be registered and log in to book a doctor. The search results wil
 # Assumptions
 1. it is available 24/7 
 2. it supports all devices systems such as (ios,android or windows)
+3. Each user must have a valid user id and password
 # External Libraries
 1. Frontend Frameworks:
 - React.js: A JavaScript library for building user interfaces, maintained by Facebook. It's known for its component-based architecture and efficient rendering.
