@@ -1,5 +1,12 @@
-# Scope
+# 1.Introduction 
+The traditional appointment scheduling processes, long waiting times and the complicated task of finding the right doctor is over , If a patient could find the right doctor and schedule an appointment using a mobile application, that might eliminate the challenges of the traditional appointment scheduling processes.
+
+## 1.1 purpose
+The major objective of this project is to reduce dependence on traditional appointment scheduling procedures by creating "MediCareMate" mobile application that can be used to find specialized doctors, their specifications, and their availability. It can also be used for scheduling an appointment, tracking of ongoing serial number, getting online medical health reports, make payments online. Doctors will be able view their daily schedules, and patients will identify the correct doctor and schedule an appointment with the help of this project.
+
+## 1.2 Scope
 The Online Appointment System for visiting doctors strives to offer patients a convenient platform to schedule appointments with healthcare professionals. This system will streamline the process of booking appointments, reducing waiting times, and enhancing overall patient experience.
+
 1. Log In: Users can securely log in to their accounts using the credentials they have registered.
 2. Log out: Users have the option to log out of their accounts in order to safeguard their data.
 3. Appointment: Users can schedule appointments with their preferred doctors.
