@@ -1,6 +1,7 @@
 # introduction
 this is an Online Doctor Appointment smart web application. This provides a login for both doctors and users. Doctors can register by giving his free timings or the times he is busy and stuff like that, the doctor can log in by giving username and password. The doctor can view the booking request becuase he has the priorety to do that unlike the customers , He can also view the feedback given by the users. 
 The users must be registered and log in to book a doctor. The search results will show the list of doctors matching users required filters and he can select one and send a request , the request will be forwarded to doctor and if he is available he will send the confirmation request back to the user and the system will update the booking request and says confirmed to the users. The users can view the status in the status tab and also he will get the mail saying the booking is Confirmed.
+
 # Scope
 The Online Appointment System for visiting doctors strives to offer patients a convenient platform to schedule appointments with healthcare professionals. This system will streamline the process of booking appointments, reducing waiting times, and enhancing overall patient experience.
 1. Log In: Users can securely log in to their accounts using the credentials they have registered.
@@ -10,6 +11,12 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 5. Ongoing Serial Numbers: Users will receive notifications regarding the current queue status and their estimated turn.
 6. Review of Doctors: Users can submit reviews for doctors by leaving comments about their experiences.
 7. Doctor and Patient Info: Information regarding doctors and patients will be securely stored for future reference.
+
+# Goals
+1. Our aim is to ensure that everyone can secure appointments with the appropriate doctor.
+2. Individuals can save time when scheduling doctor appointments.
+3. Users have the option to receive health tips from online doctors, which can help them in emergency.
+
 # Actors/ Roles
 1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and update booking status and users feedback.
 2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, see other users feedback, and checks booking status.
@@ -22,20 +29,16 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 5.  Keep user information safe from hackers or untrusted access.
 6.  make sure the system is always available for users to book appointments.
 7.  Make it easy for developers to fix issues and update the system.
+
 # Constraints
 1. Doctors must provide their available and busy timings for booking management.
 2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
 3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
+
 # Assumptions
 1. it is available 24/7 
 2. it supports all devices systems such as (ios,android or windows)
 3. Each user must have a valid user id and password
-
-# Goals
-
-1. Our aim is to ensure that everyone can secure appointments with the appropriate doctor.
-2. Individuals can save time when scheduling doctor appointments.
-3. Users have the option to receive health tips from online doctors, which can help them in emergency.
 
 # External Libraries
 1. Frontend Frameworks:
@@ -49,6 +52,7 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 3. Real time communication:
 - Socket.IO: A popular library that enables real-time bidirectional event-based communication between clients and servers using WebSockets, Provides features like room support, broadcasting to multiple sockets, and automatic reconnection.
 - Web Real Time Communication : A free, open-source project that enables peer-to-peer communication between browsers, Allows for real-time audio, video, and data transfer without the need for plugins.
+
 # Services
 1. Appointment Service:
 - Manages the booking and scheduling of appointments between users and doctors, Allows users to search for available doctors based on various criteria (specialty, location, availability), Handles the process of sending appointment requests to doctors and confirming appointments.
@@ -67,7 +71,7 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 
 ## Functional Requirements
 
-User view:
+#### User view:
 1. As a user, I want to see the doctor’s review and the doctor’s details so that I can get the best doctor according to patient demand.
 Confirmation:
 - Users have two options to share their experience and read others’ experience.
@@ -87,29 +91,29 @@ confirmation:
 - Users also can apply for the next appointment at any time.
 - The user can log out and clear his all history.
 
-Doctor’s view:
+#### Doctor’s view:
 1. As a doctor, I want to see the patient’s details and previous reports and comments on the patient so that I can give a better treatment to the patient.
 Confirmation:
 - The doctor has two options to share their patient review and read others’ reviews of the patients.
 - A doctor can see the patient’s investigation report.
 - The doctor set their profiles.
 
-# Non Functional Requirements
+## Non Functional Requirements
 
-### Performance Requirements:
+#### Performance Requirements:
 
 - The system must not accumulate high numbers of users without any fault.
 - Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
 
-### Security Requirements:
+####  Security Requirements:
 
 - System will use secure database.
 - Normal users can just read or write information but they can not edit or modify existing information.
 
-### Error Handling:
+#### Error Handling:
 
 - OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
 
-### Safety Requirements:
+#### Safety Requirements:
 
 - System use must not cause any harm to human users.
