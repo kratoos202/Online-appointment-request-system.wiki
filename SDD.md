@@ -46,3 +46,4 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 - Sends real time notifications to users and doctors about appointment updates, changes, and reminders.
 6. Search Service:
 - Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
+
