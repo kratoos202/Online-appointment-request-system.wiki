@@ -18,6 +18,17 @@ The users must be registered and log in to book a doctor. The search results wil
 # Use case diagrams and specifications <a name="Use-case-diagrams-and-specifications"></a>
  ![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
 
+
+### Use Cases for User
+|Use Cases for User   |Description                                                                                           |
+|---------------------|------------------------------------------------------------------------------------------------------|
+|**Search on Doctors**|Users search for doctors based on various criteria such as specialization, location, and availability.|
+|**Send Booking Requests**|Users send appointment booking requests to selected doctors.                                      |
+|**User Feedback**    |Users provide feedback on their experience with the doctors or the booking system                     |
+|**Register & Log In**  |Users create an account and log in to access personalized services like booking appointments.         |
+|**Check Booking Status**|Users check the status of their appointment requests, including confirmations and cancellations.   |
+
+
 # Requirements
 
 ## Functional Requirements
