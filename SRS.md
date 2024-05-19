@@ -11,24 +11,6 @@ The users must be registered and log in to book a doctor. The search results wil
 
 # Use case diagrams and specifications
  ![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
-# Quality Attributes
-1.  Make sure the system works smoothly without crashing.
-2.  make sure that the system can handle much users and appointments as it is possible.
-3.  Keep the system running fast and helpful for the quick appointments booking.
-4.  make it easy to use for the users.
-5.  Keep user information safe from hackers or untrusted access.
-6.  make sure the system is always available for users to book appointments.
-7.  Make it easy for developers to fix issues and update the system.
-
-# Constraints
-1. Doctors must provide their available and busy timings for booking management.
-2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
-3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
-
-# Assumptions
-1. it is available 24/7 
-2. it supports all devices systems such as (ios,android or windows)
-3. Each user must have a valid user id and password
 
 # Requirements
 
@@ -80,3 +62,22 @@ Confirmation:
 #### Safety Requirements:
 
 - System use must not cause any harm to human users.
+
+# Quality Attributes
+1.  Make sure the system works smoothly without crashing.
+2.  make sure that the system can handle much users and appointments as it is possible.
+3.  Keep the system running fast and helpful for the quick appointments booking.
+4.  make it easy to use for the users.
+5.  Keep user information safe from hackers or untrusted access.
+6.  make sure the system is always available for users to book appointments.
+7.  Make it easy for developers to fix issues and update the system.
+
+# Constraints
+1. Doctors must provide their available and busy timings for booking management.
+2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
+3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
+
+# Assumptions
+1. it is available 24/7 
+2. it supports all devices systems such as (ios,android or windows)
+3. Each user must have a valid user id and password
