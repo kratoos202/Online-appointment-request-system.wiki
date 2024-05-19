@@ -3,6 +3,8 @@
 2. [Actors/ Roles](#Actors/Roles)
 3. [Context diagram](#Context-diagram)
 4. [Use case diagrams and specifications](#Use-case-diagrams-and-specifications)
+ - [Use Cases for User](#Use-Cases-for-User)
+5. [Requirements](#Requirements)
 
 #  Introduction <a name="introduction"></a>
 this is an Online Doctor Appointment smart web application. This provides a login for both doctors and users. Doctors can register by giving his free timings or the times he is busy and stuff like that, the doctor can log in by giving username and password. The doctor can view the booking request becuase he has the priorety to do that unlike the customers , He can also view the feedback given by the users. 
@@ -19,7 +21,7 @@ The users must be registered and log in to book a doctor. The search results wil
  ![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
 
 
-### Use Cases for User
+### Use Cases for User <a name="Use-Cases-for-User"></a>
 |Use Cases for User   |Description                                                                                           |
 |---------------------|------------------------------------------------------------------------------------------------------|
 |**Search on Doctors**|Users search for doctors based on various criteria such as specialization, location, and availability.|
@@ -29,11 +31,11 @@ The users must be registered and log in to book a doctor. The search results wil
 |**Check Booking Status**|Users check the status of their appointment requests, including confirmations and cancellations.   |
 
 
-# Requirements
+# Requirements <a name="Requirements"></a>
 
-## Functional Requirements
+## Functional Requirements <a name="Requirements"></a>
 
-#### User view:
+User view:
 1. As a user, I want to see the doctor’s review and the doctor’s details so that I can get the best doctor according to patient demand.
 Confirmation:
 - Users have two options to share their experience and read others’ experience.
@@ -53,7 +55,7 @@ confirmation:
 - Users also can apply for the next appointment at any time.
 - The user can log out and clear his all history.
 
-#### Doctor’s view:
+Doctor’s view:
 1. As a doctor, I want to see the patient’s details and previous reports and comments on the patient so that I can give a better treatment to the patient.
 Confirmation:
 - The doctor has two options to share their patient review and read others’ reviews of the patients.
@@ -62,21 +64,21 @@ Confirmation:
 
 ## Non Functional Requirements
 
-#### Performance Requirements:
+Performance Requirements:
 
 - The system must not accumulate high numbers of users without any fault.
 - Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
 
-####  Security Requirements:
+Security Requirements:
 
 - System will use secure database.
 - Normal users can just read or write information but they can not edit or modify existing information.
 
-#### Error Handling:
+Error Handling:
 
 - OS must handle expected or non-expected errors in ways that prevent loss in information and long down time period.
 
-#### Safety Requirements:
+Safety Requirements:
 
 - System use must not cause any harm to human users.
 
