@@ -8,6 +8,9 @@ The users must be registered and log in to book a doctor. The search results wil
 
 # Context diagram
  ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
+
+# Use case diagrams and specifications
+ ![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
 # Quality Attributes
 1.  Make sure the system works smoothly without crashing.
 2.  make sure that the system can handle much users and appointments as it is possible.
