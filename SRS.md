@@ -2,9 +2,17 @@
 1. [introduction](#introduction)
 2. [Actors/ Roles](#Actors/Roles)
 3. [Context diagram](#Context-diagram)
-4. [Use case diagrams and specifications](#Use-case-diagrams-and-specifications)
- - [Use Cases for User](#Use-Cases-for-User)
+4. [Use case diagram](#Use-case-diagram)
+  - [Use Case diagram schedule](#Use-Case-diagram-schedule)
+  - [Use Cases for User](#Use-Cases-for-User)
+  - [Use Cases for Doctor](#Use-Cases-for-Doctor)
+  - [Interactions Summary](#Interactions-Summary)
 5. [Requirements](#Requirements)
+  - [Functional Requirements](#Functional-Requirements)
+  - [Non Functional Requirements](#Non-Functional-Requirements)
+6. [Quality Attributes](#Quality-Attributes)
+7. [Constraints ](#Constraints)
+8. [Assumptions ](#Assumptions )
 
 #  Introduction <a name="introduction"></a>
 this is an Online Doctor Appointment smart web application. This provides a login for both doctors and users. Doctors can register by giving his free timings or the times he is busy and stuff like that, the doctor can log in by giving username and password. The doctor can view the booking request becuase he has the priorety to do that unlike the customers , He can also view the feedback given by the users. 
@@ -17,16 +25,16 @@ The users must be registered and log in to book a doctor. The search results wil
 # Context diagram <a name="Context-diagram"></a>
  ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
 
-# Use case diagrams and specifications <a name="Use-case-diagrams-and-specifications"></a>
+# Use case diagram <a name="Use-case-diagram"></a>
  ![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
 
 
-# Use Case diagram schedule
+# Use Case diagram schedule <a name="Use-Case-diagram-schedule"></a>
 ### Actors
 1. User: Individuals using the system to book appointments with doctors.
 2. Doctor: Medical professionals who manage their availability and appointments.
 
-### Use Cases for User
+### Use Cases for User <a name="Use-Cases-for-User"></a>
 |Use Case             |Description                                                                                           |
 |---------------------|------------------------------------------------------------------------------------------------------|
 |**Search on Doctors**|Users search for doctors based on various criteria such as specialization, location, and availability.|
@@ -35,7 +43,7 @@ The users must be registered and log in to book a doctor. The search results wil
 |**Register & Log In**  |Users create an account and log in to access personalized services like booking appointments.         |
 |**Check Booking Status**|Users check the status of their appointment requests, including confirmations and cancellations.   |
 
-### Use Cases for Doctor
+### Use Cases for Doctor <a name="Use-Cases-for-Doctor"></a>
 |Use Case             |Description                                                                                           |
 |---------------------|------------------------------------------------------------------------------------------------------|
 |**Set Schedule**     |Doctors set their availability schedules in the system.                                               |
@@ -43,14 +51,14 @@ The users must be registered and log in to book a doctor. The search results wil
 |**Check Booking Status**|Doctors review the status of all incoming booking requests.                                        |
 
 
-### Interactions Summary
+### Interactions Summary <a name="Interactions-Summary"></a>
 - User Interactions: Search for doctors, send booking requests, provide feedback, register and log in, check booking status.
 - Doctor Interactions: Set schedule, update booking status, check booking status.
 
 
 # Requirements <a name="Requirements"></a>
 
-## Functional Requirements <a name="Requirements"></a>
+## Functional Requirements <a name="Functional-Requirements"></a>
 
 User view:
 1. As a user, I want to see the doctor’s review and the doctor’s details so that I can get the best doctor according to patient demand.
@@ -79,7 +87,7 @@ Confirmation:
 - A doctor can see the patient’s investigation report.
 - The doctor set their profiles.
 
-## Non Functional Requirements
+## Non Functional Requirements <a name="Non-Functional-Requirements"></a>
 
 Performance Requirements:
 
@@ -99,7 +107,7 @@ Safety Requirements:
 
 - System use must not cause any harm to human users.
 
-# Quality Attributes
+# Quality Attributes <a name="Quality-Attributes"></a>
 1.  Make sure the system works smoothly without crashing.
 2.  make sure that the system can handle much users and appointments as it is possible.
 3.  Keep the system running fast and helpful for the quick appointments booking.
@@ -108,12 +116,12 @@ Safety Requirements:
 6.  make sure the system is always available for users to book appointments.
 7.  Make it easy for developers to fix issues and update the system.
 
-# Constraints
+# Constraints <a name="Constraints"></a>
 1. Doctors must provide their available and busy timings for booking management.
 2. Doctors have priority access to view booking requests and feedback, while users have limited access to these features.
 3. Requests are forwarded from users to admins and then to doctors, with confirmation notifactions updates thats sent to users.
 
-# Assumptions
+# Assumptions <a name="Assumptions"></a>
 1. it is available 24/7 
 2. it supports all devices systems such as (ios,android or windows)
 3. Each user must have a valid user id and password
