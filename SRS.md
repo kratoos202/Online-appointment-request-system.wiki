@@ -21,14 +21,31 @@ The users must be registered and log in to book a doctor. The search results wil
  ![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
 
 
-### Use Cases for User <a name="Use-Cases-for-User"></a>
-|Use Cases for User   |Description                                                                                           |
+# Use Case diagram schedule
+### Actors
+1. User: Individuals using the system to book appointments with doctors.
+2. Doctor: Medical professionals who manage their availability and appointments.
+
+### Use Cases for User
+|Use Case             |Description                                                                                           |
 |---------------------|------------------------------------------------------------------------------------------------------|
 |**Search on Doctors**|Users search for doctors based on various criteria such as specialization, location, and availability.|
 |**Send Booking Requests**|Users send appointment booking requests to selected doctors.                                      |
 |**User Feedback**    |Users provide feedback on their experience with the doctors or the booking system                     |
 |**Register & Log In**  |Users create an account and log in to access personalized services like booking appointments.         |
 |**Check Booking Status**|Users check the status of their appointment requests, including confirmations and cancellations.   |
+
+### Use Cases for Doctor
+|Use Case             |Description                                                                                           |
+|---------------------|------------------------------------------------------------------------------------------------------|
+|**Set Schedule**     |Doctors set their availability schedules in the system.                                               |
+|**Update Booking Status**|Doctors update the status of booking requests (e.g., accept, reject, reschedule).                 |
+|**Check Booking Status**|Doctors review the status of all incoming booking requests.                                        |
+
+
+### Interactions Summary
+- User Interactions: Search for doctors, send booking requests, provide feedback, register and log in, check booking status.
+- Doctor Interactions: Set schedule, update booking status, check booking status.
 
 
 # Requirements <a name="Requirements"></a>
