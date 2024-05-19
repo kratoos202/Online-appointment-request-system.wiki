@@ -20,6 +20,9 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 2. Individuals can save time when scheduling doctor appointments.
 3. Users have the option to receive health tips from online doctors, which can help them in emergency.
 
+# Entity-Relationship Diagram (ERD)
+![image27](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/e2bc4a85-b4f7-4cb4-a0b0-a4d53ca38218)
+
 # 2.External Libraries
 1. Frontend Frameworks:
 - React.js: A JavaScript library for building user interfaces, maintained by Facebook. It's known for its component-based architecture and efficient rendering.
