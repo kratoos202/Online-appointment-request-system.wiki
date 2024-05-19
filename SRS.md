@@ -1,6 +1,8 @@
 # Table of Contents
 1. [introduction](#introduction)
 2. [Actors/ Roles](#Actors/Roles)
+3. [Context diagram](#Context-diagram)
+4. [Use case diagrams and specifications](#Use-case-diagrams-and-specifications)
 
 #  Introduction <a name="introduction"></a>
 this is an Online Doctor Appointment smart web application. This provides a login for both doctors and users. Doctors can register by giving his free timings or the times he is busy and stuff like that, the doctor can log in by giving username and password. The doctor can view the booking request becuase he has the priorety to do that unlike the customers , He can also view the feedback given by the users. 
@@ -10,21 +12,11 @@ The users must be registered and log in to book a doctor. The search results wil
 1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and update booking status and users feedback.
 2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, see other users feedback, and checks booking status.
 
-# Context diagram
+# Context diagram <a name="Context-diagram"></a>
  ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
 
-# Use case diagrams and specifications
+# Use case diagrams and specifications <a name="Use-case-diagrams-and-specifications"></a>
  ![case dia](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/14d8b255-d5a9-4c23-949b-08164befb96a)
-
-### Use Cases for User
-|Use Cases for User   |Description                                                                                           |
-|---------------------|------------------------------------------------------------------------------------------------------|
-|**Search on Doctors**|Users search for doctors based on various criteria such as specialization, location, and availability.|
-|**Send Booking Requests**|Users send appointment booking requests to selected doctors.                                      |
-|**User Feedback**    |Users provide feedback on their experience with the doctors or the booking system                     |
-|**Register & Log In  |Users create an account and log in to access personalized services like booking appointments.         |
-|**Check Booking Status**|Users check the status of their appointment requests, including confirmations and cancellations.   |
-
 
 # Requirements
 
