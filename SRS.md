@@ -6,6 +6,8 @@ The users must be registered and log in to book a doctor. The search results wil
 1. Doctor: Registers and logs in to the system, Sets availability schedule and views booking requests and update booking status and users feedback.
 2. User : Registers and logs in to the system, Searches for doctors based on filters, sends booking requests, see other users feedback, and checks booking status.
 
+# Context diagram
+ ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/03f5776e-6d6a-4d0f-816d-93f0f77225c3)
 # Quality Attributes
 1.  Make sure the system works smoothly without crashing.
 2.  make sure that the system can handle much users and appointments as it is possible.
