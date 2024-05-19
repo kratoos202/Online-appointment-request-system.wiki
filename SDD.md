@@ -7,15 +7,6 @@ The major objective of this project is to reduce dependence on traditional appoi
 ## 1.2 Scope
 The Online Appointment System for visiting doctors strives to offer patients a convenient platform to schedule appointments with healthcare professionals. This system will streamline the process of booking appointments, reducing waiting times, and enhancing overall patient experience.
 
-1. Log In: Users can securely log in to their accounts using the credentials they have registered.
-2. Log out: Users have the option to log out of their accounts in order to safeguard their data.
-3. Appointment: Users can schedule appointments with their preferred doctors.
-4. Doctor Arrival and Departure time: The system will record the arrival and departure times of doctors. Users will be notified at these times.
-5. Ongoing Serial Numbers: Users will receive notifications regarding the current queue status and their estimated turn.
-6. Review of Doctors: Users can submit reviews for doctors by leaving comments about their experiences.
-7. Doctor and Patient Info: Information regarding doctors and patients will be securely stored for future reference.
-
-## 1.3 Goals
 1. Our aim is to ensure that everyone can secure appointments with the appropriate doctor.
 2. Individuals can save time when scheduling doctor appointments.
 3. Users have the option to receive health tips from online doctors, which can help them in emergency.
