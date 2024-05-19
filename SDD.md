@@ -41,3 +41,5 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 6. Search Service:
 - Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
 
+5. Wire Frame
+ 
