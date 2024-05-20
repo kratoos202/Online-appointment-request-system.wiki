@@ -1,3 +1,12 @@
+# Table of Contents
+1. [Introduction](#introduction)
+2. [User Interface Overview](#user-interface-overview)
+3. [Features and Functionality](#features-and-functionality)
+4. [Data Input and Output](#data-input-and-output)
+5. [Troubleshooting](#troubleshooting)
+6. [FAQs](#faqs)
+7. [Contact Information](#contact-information)
+
 # Introduction
  The "MediCare Mate" is a web-based application that facilitates online scheduling for patients , and the main point of the application is to help the users to find the right doctor at the right time , and all that just by Uncomplicated application , and it is soo easy to use specially for patients .
 
