@@ -26,8 +26,8 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 1. Our aim is to ensure that everyone can secure appointments with the appropriate doctor.
 2. Individuals can save time when scheduling doctor appointments.
 3. Users have the option to receive health tips from online doctors, which can help them in emergency.
-
-# 2. class diagram <a name="class-diagram"></a>
+----------------------------------------------------------------------------------------------------------------
+# 2. Class diagram <a name="class-diagram"></a>
 
  Explanation
 
@@ -47,6 +47,10 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 - Attributes: FeedbackID, UserID, DoctorID, Rating, Comments, FeedbackDate.
 - Methods: submitFeedback(), updateFeedback().
 
+
+<img width="377" alt="classDiagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/adad0540-8aa8-4cff-80b8-63f898f1676c">
+
+
 Relationships
 1. User and Appointment:
 - One user can have multiple appointments.
@@ -60,12 +64,8 @@ Relationships
 4. Doctor and Feedback:
 - One doctor can receive multiple feedbacks.
 - Represented by the DoctorID attribute in the Feedback class.
-
-<img width="377" alt="classDiagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/adad0540-8aa8-4cff-80b8-63f898f1676c">
-
-
-
-# 3.sequence diagram <a name="sequence-diagram"></a>
+----------------------------------------------------------------------------------------------------------------
+# 3.Sequence diagram <a name="sequence-diagram"></a>
 
 ## Scenario: User Books an Appointment and Provides Feedback
 
@@ -108,8 +108,8 @@ Relationships
 * The System saves the feedback by sending a saveFeedback request to the Feedback system.
 * The Feedback system stores the feedback and responds with confirmFeedback.
 * The System then confirms back to the User with feedbackConfirmation.
-
-# 4.component diagram <a name="component-diagram"></a>
+----------------------------------------------------------------------------------------------------------------
+# 4.Component diagram <a name="component-diagram"></a>
 
 ## Components and Layers
 
@@ -130,7 +130,7 @@ Relationships
 
 <img width="279" alt="component diagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/54cd9c63-52bc-4965-a76f-9c21d4c56e20">
 
-# another component diagram <a name="component-diagram"></a>
+# Another component diagram <a name="component-diagram"></a>
 <img width="438" alt="component diagram2" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/a2b6b311-e8d5-414c-8240-af54d0cb96cc">
 
 ## Explanation
@@ -153,11 +153,11 @@ Controllers
 * UserRepository: Handles data access operations for users.
 * DoctorRepository: Manages data access
 
-
+----------------------------------------------------------------------------------------------------------------
 # 5.Entity-Relationship Diagram (ERD) <a name="Entity-Relationship-Diagram-(ERD)"></a>
 ![image27](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/e2bc4a85-b4f7-4cb4-a0b0-a4d53ca38218)
 
-
+----------------------------------------------------------------------------------------------------------------
 # 6.External Libraries <a name="External-Libraries"></a>
 1. Frontend Frameworks:
 - React.js: A JavaScript library for building user interfaces, maintained by Facebook. It's known for its component-based architecture and efficient rendering.
@@ -170,7 +170,7 @@ Controllers
 3. Real time communication:
 - Socket.IO: A popular library that enables real-time bidirectional event-based communication between clients and servers using WebSockets, Provides features like room support, broadcasting to multiple sockets, and automatic reconnection.
 - Web Real Time Communication : A free, open-source project that enables peer-to-peer communication between browsers, Allows for real-time audio, video, and data transfer without the need for plugins.
-
+----------------------------------------------------------------------------------------------------------------
 # 7.Services <a name="Services"></a>
 1. Appointment Service:
 - Manages the booking and scheduling of appointments between users and doctors, Allows users to search for available doctors based on various criteria (specialty, location, availability), Handles the process of sending appointment requests to doctors and confirming appointments.
@@ -184,6 +184,8 @@ Controllers
 - Sends real time notifications to users and doctors about appointment updates, changes, and reminders.
 6. Search Service:
 - Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
+
+----------------------------------------------------------------------------------------------------------------
 # 8. User Interface <a name="User-Interface"></a>
 ### 8.1 WireFrame <a name="WireFrame"></a>
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/40cf3bde-2f27-46a3-b3fd-c1616e1bca94)
