@@ -67,18 +67,18 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 6. Search Service:
 - Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
 # 8. User Interface <a name="User-Interface"></a>
-### 8.1 WireFrame : <a name="WireFrame"></a>
+### 8.1 WireFrame <a name="WireFrame"></a>
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/40cf3bde-2f27-46a3-b3fd-c1616e1bca94)
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/6a995b4d-09c1-4971-97a5-033542e6d103)
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/b8a2eecd-7a15-4d8f-bb52-36d2dbf7d655)
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/8f760a97-52ed-4e88-b0b6-5c09d8c1040a)
 ![Screenshot 2024-05-17 144352](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/8ce1f84d-1792-4565-b144-e42c520fbd77)
 
-### 8.2 Mock-up : <a name="Mock-up"></a>
+### 8.2 Mock-up <a name="Mock-up"></a>
  ![Screenshot 2024-05-19 224651](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/727f79be-6a25-4874-9997-02d712151c64) 
  ![Screenshot 2024-05-19 224719](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/5badc765-3855-47d0-a762-6c3591824861)
  ![Screenshot 2024-05-19 224819](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/ff223bdc-9a81-4295-a494-3da562634d77)
  ![Screenshot 2024-05-19 224836](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/75d324fc-20dc-4058-9012-f5eb48e4261b)
  ![Screenshot 2024-05-19 224851](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/328e4dd8-ffc2-4845-8fff-0bcbd2ed47b3)
-### 8.3 Prototype : <a name="Prototype"></a>
+### 8.3 Prototype <a name="Prototype"></a>
  https://www.figma.com/proto/nCZ0o9899BSsndGSi1nICj/Dokterian---Doctor-Appointment-Mobile-App-(Community)?node-id=103-143&t=tYYQPE873ZPg88NL-1&scaling=scale-down&page-id=102%3A148&starting-point-node-id=103%3A143&show-proto-sidebar=1
