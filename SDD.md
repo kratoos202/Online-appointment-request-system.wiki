@@ -69,11 +69,11 @@ Relationships
 
 ## Scenario: User Books an Appointment and Provides Feedback
 
-### 1. The user logs in.
-### 2. The user searches for a doctor.
-### 3. The user books an appointment with the doctor.
-### 4. The user attends the appointment.
-### 5. The user provides feedback for the doctor after the appointment.
+1. The user logs in.
+2. The user searches for a doctor.
+3. The user books an appointment with the doctor.
+4. The user attends the appointment.
+5. The user provides feedback for the doctor after the appointment.
 
 <img width="542" alt="Sequence diagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/5ab37754-5df3-438b-ae26-915cd5d983e0">
 
