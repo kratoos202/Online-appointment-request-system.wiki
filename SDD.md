@@ -28,13 +28,54 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 3. Users have the option to receive health tips from online doctors, which can help them in emergency.
 
 # 2. class diagram <a name="class-diagram"></a>
- 
-![979af662-3bcd-4f25-949a-88d2238cf562](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/d352fb48-7244-40af-9a00-753b600dc9ca)
+
+ Explanation
+
+1. User Class:
+- Attributes: UserID, FirstName, LastName, Email, Password, Phone, RegistrationDate.
+- Methods: getFullName(), register(), login().
+
+2. Doctor Class:
+- Attributes: DoctorID, FirstName, LastName, Specialization, Email, Phone, Availability.
+- Methods: getFullName(), getAvailableSlots().
+
+3. Appointment Class:
+- Attributes: AppointmentID, UserID, DoctorID, AppointmentDate, AppointmentTime, Status, Feedback.
+- Methods: schedule(), cancel(), updateStatus().
+
+4. Feedback Class:
+- Attributes: FeedbackID, UserID, DoctorID, Rating, Comments, FeedbackDate.
+- Methods: submitFeedback(), updateFeedback().
+
+Relationships
+1. User and Appointment:
+- One user can have multiple appointments.
+- Represented by the UserID attribute in the Appointment class.
+2. Doctor and Appointment:
+- One doctor can have multiple appointments.
+- Represented by the DoctorID attribute in the Appointment class.
+3. User and Feedback:
+- One user can provide multiple feedbacks.
+- Represented by the UserID attribute in the Feedback class.
+4. Doctor and Feedback:
+- One doctor can receive multiple feedbacks.
+- Represented by the DoctorID attribute in the Feedback class.
+
+<img width="377" alt="classDiagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/adad0540-8aa8-4cff-80b8-63f898f1676c">
+
+
 
 # 3.sequence diagram <a name="sequence-diagram"></a>
-![9dc2d8c8-5ab9-42eb-9093-5331da32d0a2](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/9241fe08-e3ad-43ce-9902-0773fabdc788)
+
+<img width="542" alt="Sequence diagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/5ab37754-5df3-438b-ae26-915cd5d983e0">
+
 
 # 4.component diagram <a name="component-diagram"></a>
+
+<img width="279" alt="component diagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/54cd9c63-52bc-4965-a76f-9c21d4c56e20">
+
+# another component diagram <a name="component-diagram"></a>
+<img width="438" alt="component diagram2" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/a2b6b311-e8d5-414c-8240-af54d0cb96cc">
 
 # 5.Entity-Relationship Diagram (ERD) <a name="Entity-Relationship-Diagram-(ERD)"></a>
 ![image27](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/e2bc4a85-b4f7-4cb4-a0b0-a4d53ca38218)
