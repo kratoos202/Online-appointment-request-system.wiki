@@ -1,23 +1,23 @@
 # Table of Contents
 1. [Introduction](#introduction)
-2. [User Interface Overview](#user-interface-overview)
-3. [Features and Functionality](#features-and-functionality)
-4. [Data Input and Output](#data-input-and-output)
-5. [Troubleshooting](#troubleshooting)
-6. [FAQs](#faqs)
-7. [Contact Information](#contact-information)
+2. [User Interface Overview](#User-Interface-Overview)
+3. [Features and Functionality](#Features-and-Functionality)
+4. [Data Input and Output](#Data-Input-and-Output)
+5. [Troubleshooting](#Troubleshooting)
+6. [FAQs](#FAQs)
+7. [Contact Information](#Contact-Information)
 
-# Introduction
+# Introduction <a name="introduction"></a>
  The "MediCare Mate" is a web-based application that facilitates online scheduling for patients , and the main point of the application is to help the users to find the right doctor at the right time , and all that just by Uncomplicated application , and it is soo easy to use specially for patients .
 
-# User Interface Overview
+# User Interface Overview <a name="User-Interface-Overview"></a>
 ### Description of the main interface elements . 
 ![Screenshot 2024-05-20 165153](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/133b4b8d-bda4-481c-bae6-2eb846c0aac8)
 ![Screenshot 2024-05-20 165207](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/76a54e8b-f0d7-4a7b-8a23-454043cbbebd)
 ![Screenshot 2024-05-20 165222](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/200d7604-3873-467a-b54a-f4e248fc5665)
 ![Screenshot 2024-05-20 165239](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/46014165-04b1-4f25-9320-3d00ebbe3be3)
 
-# Features and Functionality
+# Features and Functionality <a name="Features-and-Functionality"></a>
 ### 1. Online Appointment Scheduling :
  - patients can schedule appointments with the right doctor online
 
@@ -43,7 +43,7 @@
 ### 8. User-friendly Interface :
  - Uncomplicated Interface so it be easy to use.
 
-# Data Input and Output
+# Data Input and Output <a name="Data-Input-and-Output"></a>
 ### Input:
 
  - Scheduling Information: Patients provide appointment date, time, personal details, and the reason for their visit.
@@ -57,7 +57,7 @@
  - Appointment Reminders: Automated reminders are sent to patients about their appointments.
  - Appointment History: Patients and clinic staff can view details of past appointments.
 
-# Troubleshooting:
+# Troubleshooting <a name="Troubleshooting"></a>
 
  1. Unable to Access the Application ?
  - Solution: Verify internet connection, try a different browser, or contact support if the issue not solved.
@@ -68,7 +68,7 @@
  4. Missing Notification Emails ?
  - Solution: confirm email address in profile, and add the application's email to contacts.
 
-# FAQs:
+# FAQs <a name="FAQs"></a>
 
  1. How do I schedule an appointment ?
  - Answer: Log in, navigate to "Schedule Appointment," select an available time slot, and fill in the necessary details.
@@ -77,7 +77,7 @@
  3. How do I recover my password?
  - Answer: Click "Forgot Password" on the login page, enter your email, and follow the instructions provided.
 
-# Contact Information:
+# Contact Information <a name="Contact-Information"></a>
  1. Email Support:
  - For technical support and inquiries, email: medicaremate.support@gmail.com
  2. Phone Support:
