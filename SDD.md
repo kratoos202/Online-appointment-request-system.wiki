@@ -67,15 +67,92 @@ Relationships
 
 # 3.sequence diagram <a name="sequence-diagram"></a>
 
+## Scenario: User Books an Appointment and Provides Feedback
+
+### 1. The user logs in.
+### 2. The user searches for a doctor.
+### 3. The user books an appointment with the doctor.
+### 4. The user attends the appointment.
+### 5. The user provides feedback for the doctor after the appointment.
+
 <img width="542" alt="Sequence diagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/5ab37754-5df3-438b-ae26-915cd5d983e0">
 
+## Explanation of the Sequence Diagram
+
+### Login Process:
+
+* The User sends a login() request to the System.
+* The System verifies the credentials and responds with loginStatus.
+
+### Search for a Doctor:
+
+* The User requests to searchDoctor().
+* The System processes the search and returns a doctorList to the User.
+
+### Book an Appointment:
+
+* The User selects a doctor and requests to bookAppointment().
+* The System creates an Appointment and sends a createAppointment request.
+* The Appointment system confirms the booking by responding with confirmAppointment.
+* The System then informs the User with appointmentConfirmation.
+
+### Attend the Appointment:
+
+* On the day of the appointment, the User indicates they attendAppointment().
+* The System notifies the Doctor of the appointment.
+* (Note: In a real-world scenario, this might involve more detailed steps such as reminders, status updates, etc.)
+
+### Provide Feedback:
+
+* After the appointment, the User provides feedback via giveFeedback().
+* The System saves the feedback by sending a saveFeedback request to the Feedback system.
+* The Feedback system stores the feedback and responds with confirmFeedback.
+* The System then confirms back to the User with feedbackConfirmation.
 
 # 4.component diagram <a name="component-diagram"></a>
+
+## Components and Layers
+
+1. Web Server
+2. Controllers
+- UserController
+- DoctorController
+- AppointmentController
+- FeedbackController
+3. Services
+- UserService
+- DoctorService
+- AppointmentService
+- FeedbackService
+4. Repositories
+- UserRepository
+- DoctorRepository
 
 <img width="279" alt="component diagram" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/54cd9c63-52bc-4965-a76f-9c21d4c56e20">
 
 # another component diagram <a name="component-diagram"></a>
 <img width="438" alt="component diagram2" src="https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/a2b6b311-e8d5-414c-8240-af54d0cb96cc">
+
+## Explanation
+1- Web Server
+* Hosts the Healthcare Web Application, which is the main entry point for users.
+Controllers
+
+2- UserController: Handles requests related to user operations.
+* DoctorController: Manages requests related to doctor operations.
+* AppointmentController: Deals with requests for appointment management.
+* FeedbackController: Handles feedback-related requests.
+
+3- Services
+* UserService: Contains business logic related to user operations.
+* DoctorService: Contains business logic related to doctor operations.
+* AppointmentService: Contains business logic for managing appointments.
+* FeedbackService: Contains business logic for handling feedback.
+
+4- Repositories
+* UserRepository: Handles data access operations for users.
+* DoctorRepository: Manages data access
+
 
 # 5.Entity-Relationship Diagram (ERD) <a name="Entity-Relationship-Diagram-(ERD)"></a>
 ![image27](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/e2bc4a85-b4f7-4cb4-a0b0-a4d53ca38218)
