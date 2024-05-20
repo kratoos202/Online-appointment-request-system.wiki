@@ -10,20 +10,21 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 1. Our aim is to ensure that everyone can secure appointments with the appropriate doctor.
 2. Individuals can save time when scheduling doctor appointments.
 3. Users have the option to receive health tips from online doctors, which can help them in emergency.
+
 # 2. class diagram 
  
 ![979af662-3bcd-4f25-949a-88d2238cf562](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/d352fb48-7244-40af-9a00-753b600dc9ca)
-
-# 2.Entity-Relationship Diagram (ERD)
-![image27](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/e2bc4a85-b4f7-4cb4-a0b0-a4d53ca38218)
 
 # 3.sequence diagram 
 ![9dc2d8c8-5ab9-42eb-9093-5331da32d0a2](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/9241fe08-e3ad-43ce-9902-0773fabdc788)
 
 # 4.component diagram 
 
+# 5.Entity-Relationship Diagram (ERD)
+![image27](https://github.com/kratoos202/Online-appointment-request-system/assets/165022627/e2bc4a85-b4f7-4cb4-a0b0-a4d53ca38218)
 
-# 5.External Libraries
+
+# 6.External Libraries
 1. Frontend Frameworks:
 - React.js: A JavaScript library for building user interfaces, maintained by Facebook. It's known for its component-based architecture and efficient rendering.
 - Angular: A platform and framework for building single-page client applications using HTML and TypeScript. Developed and maintained by Google.
@@ -36,7 +37,7 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 - Socket.IO: A popular library that enables real-time bidirectional event-based communication between clients and servers using WebSockets, Provides features like room support, broadcasting to multiple sockets, and automatic reconnection.
 - Web Real Time Communication : A free, open-source project that enables peer-to-peer communication between browsers, Allows for real-time audio, video, and data transfer without the need for plugins.
 
-# 6.Services
+# 7.Services
 1. Appointment Service:
 - Manages the booking and scheduling of appointments between users and doctors, Allows users to search for available doctors based on various criteria (specialty, location, availability), Handles the process of sending appointment requests to doctors and confirming appointments.
 2. Doctor Service:
@@ -49,19 +50,19 @@ The Online Appointment System for visiting doctors strives to offer patients a c
 - Sends real time notifications to users and doctors about appointment updates, changes, and reminders.
 6. Search Service:
 - Provides search functionality for users to find doctors based on various filters such as specialty, location, availability, and user ratings.
-# 7. User Interface
-### 7.1 WireFrame :
+# 8. User Interface
+### 8.1 WireFrame :
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/40cf3bde-2f27-46a3-b3fd-c1616e1bca94)
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/6a995b4d-09c1-4971-97a5-033542e6d103)
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/b8a2eecd-7a15-4d8f-bb52-36d2dbf7d655)
 ![image](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/8f760a97-52ed-4e88-b0b6-5c09d8c1040a)
 ![Screenshot 2024-05-17 144352](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/8ce1f84d-1792-4565-b144-e42c520fbd77)
 
-### 7.2 Mock-up :
+### 8.2 Mock-up :
  ![Screenshot 2024-05-19 224651](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/727f79be-6a25-4874-9997-02d712151c64) 
  ![Screenshot 2024-05-19 224719](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/5badc765-3855-47d0-a762-6c3591824861)
  ![Screenshot 2024-05-19 224819](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/ff223bdc-9a81-4295-a494-3da562634d77)
  ![Screenshot 2024-05-19 224836](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/75d324fc-20dc-4058-9012-f5eb48e4261b)
  ![Screenshot 2024-05-19 224851](https://github.com/kratoos202/Online-appointment-request-system/assets/163130603/328e4dd8-ffc2-4845-8fff-0bcbd2ed47b3)
-### 7.3 Prototype :
+### 8.3 Prototype :
  https://www.figma.com/proto/nCZ0o9899BSsndGSi1nICj/Dokterian---Doctor-Appointment-Mobile-App-(Community)?node-id=103-143&t=tYYQPE873ZPg88NL-1&scaling=scale-down&page-id=102%3A148&starting-point-node-id=103%3A143&show-proto-sidebar=1
