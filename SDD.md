@@ -10,7 +10,7 @@
 6. [External Libraries](#External-Libraries)
 7. [Services](#Services)
 8. [User Interface](#User-Interface)
- - 8.1 [Wireframe](#Wireframe)
+ - 8.1 [WireFrame](#WireFrame)
  - 8.2 [Mock-up](#Mock-up)
  - 8.3 [Prototype](#Prototype)
 
