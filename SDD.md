@@ -1,18 +1,18 @@
 # Table of Contents
 
-1. [Introduction](#introduction)
- - 1.1 [Purpose](#purpose)
- - 1.2 [Scope](#scope)
-2. [Class Diagram](#class-diagram)
-3. [Sequence Diagram](#sequence-diagram)
-4. [Component Diagram](#component-diagram)
-5. [Entity-Relationship Diagram (ERD)](#entity-relationship-diagram-erd)
-6. [External Libraries](#external-libraries)
-7. [Services](#services)
-8. [User Interface](#user-interface)
- - 8.1 [Wireframe](#wireframe)
- - 8.2 [Mock-up](#mock-up)
- - 8.3 [Prototype](#prototype)
+1. [Introduction](#Introduction)
+ - 1.1 [Purpose](#Purpose)
+ - 1.2 [Scope](#Scope)
+2. [Class Diagram](#Class-Diagram)
+3. [Sequence Diagram](#Sequence-Diagram)
+4. [Component Diagram](#Component-Diagram)
+5. [Entity-Relationship Diagram (ERD)](#Entity-Relationship-Diagram-(ERD))
+6. [External Libraries](#External-Libraries)
+7. [Services](#Services)
+8. [User Interface](#User-Interface)
+ - 8.1 [Wireframe](#Wireframe)
+ - 8.2 [Mock-up](#Mock-up)
+ - 8.3 [Prototype](#Prototype)
 
 # 1.Introduction <a name="introduction"></a>
 The traditional appointment scheduling processes, long waiting times and the complicated task of finding the right doctor is over , If a patient could find the right doctor and schedule an appointment using a mobile application, that might eliminate the challenges of the traditional appointment scheduling processes.
