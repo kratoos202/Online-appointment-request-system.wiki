@@ -72,5 +72,5 @@
  1. Email Support:
  - For technical support and inquiries, email: medicaremate.support@gmail.com
  2. Phone Support:
- - Contact our support team at: 999-777-975 ()
+ - Contact our support team at: 999-777-975 .
  - Available Saturday to Thursday, 9:00 AM to 3:00 PM .
