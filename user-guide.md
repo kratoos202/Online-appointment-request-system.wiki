@@ -65,7 +65,7 @@
  - Answer: Log in, navigate to "Schedule Appointment," select an available time slot, and fill in the necessary details.
  2. Can I change or cancel an appointment?
  - Answer: Yes, go to "My Appointments" and choose the reschedule or cancel option.
- 3.How do I recover my password?
+ 3. How do I recover my password?
  - Answer: Click "Forgot Password" on the login page, enter your email, and follow the instructions provided.
 
 # Contact Information:
